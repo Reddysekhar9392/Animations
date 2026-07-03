@@ -1,0 +1,133 @@
+body {
+    background-color:black;
+    margin: 0;
+    padding: o;
+    box-sizing: border-box;
+}
+
+.text {
+    text-align: center;
+    margin: 0;
+}
+
+h1 {
+    color: orange;
+    
+}
+p {
+    color: white; 
+}
+
+h2 {
+    color: orange;
+    font-size: 15px;
+    margin: 45px;     
+    padding: 3%;                      
+
+}
+
+.row{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+.box {
+    background-color: rgb(231, 168, 50);
+    width:100px;
+    height: 100px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font: bold;
+    transition: all 0.5ms ease-in-out;
+}
+
+.box.ease:hover {
+    background-color: aqua;
+}
+
+.box.linear:hover {
+    background-color: aqua;
+    transform: translateX(-10px);
+    transition-timing-function: linear;    
+}
+
+.box.ease-out:hover {
+    background-color: aqua;
+    transform: translateY(-10px);
+    transition-timing-function: ease-out;
+}
+
+.box.translate:hover {
+    background-color: aqua;
+    border-radius: 50%;
+    transform: translateY(-10px);
+}
+
+.box.scale:hover { 
+    background-color: aqua;
+    transform: scale(1.2); 
+}
+
+.box.rotate:hover  {
+    background-color: aqua;
+    transform: rotate(20deg); 
+}
+
+.box.combined:hover {
+    background-color: aqua;
+    transform: translateY(-10px) scale(1.1) rotate(20deg); 
+}
+
+
+@keyframes floatAnim {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+.box.float:hover {
+    background-color: aqua; 
+    animation: floatAnim 2s ease-in-out infinite; 
+}
+
+
+@keyframes pulseAnim {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+.box.pulse:hover {
+    background-color: aqua;
+    animation: pulseAnim 1.5s ease-in-out ; 
+}
+
+@keyframes spinAnim {
+    from { transform: rotate(5deg); }
+    to { transform: rotate(360deg); }
+}
+
+.box.spin:hover  { 
+    background-color: aqua;
+    animation: spinAnim 3s linear infinite; 
+}
+
+
+
+.box.star:hover  { 
+    background-color: aqua;
+    clip-path: polygon(
+    50% 0%,   /* top */
+    61% 35%,  /* upper right */
+    98% 35%,  /* far right */
+    68% 57%,  /* lower right */
+    79% 91%,  /* bottom right */
+    50% 70%,  /* bottom center */
+    21% 91%,  /* bottom left */
+    32% 57%,  /* lower left */
+    2% 35%,   /* far left */
+    39% 35%   /* upper left */
+    ); 
+
+}
